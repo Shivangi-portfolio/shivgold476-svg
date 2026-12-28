@@ -1,16 +1,109 @@
-## Hi there 👋
 
-<!--
-**shivgold476-svg/shivgold476-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I'm Shivangi!
 
-Here are some ideas to get you started:
+📊 Data Analyst | Generative AI Enthusiast | Data-Driven Problem Solver
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I have completed a Data Analytics + Generative AI course, gaining knowledge of data analysis, business intelligence, visualization, and AI-powered productivity.
+
+I am passionate about transforming raw data into meaningful insights and solving real-world business problems through data.
+
+🚀 About Me
+
+🎓 Completed Data Analytics + Generative AI Course
+
+📊 Skilled in SQL, Microsoft Excel & Power BI
+
+🤖 Exploring Generative AI and AI-powered tools
+
+🐍 Working with Python, Pandas & NumPy
+
+📈 Interested in Business Intelligence and Data Visualization
+
+🎯 Focused on practical projects and continuous learning
+
+🛠️ Technical Skills
+
+📊 Data Analytics
+
+
+
+
+
+🐍 Programming & Data Processing
+
+
+
+
+
+🤖 Artificial Intelligence
+
+
+
+
+⚙️ Tools
+
+
+
+📁 My Data Analytics Projects
+
+I am building practical projects to demonstrate my analytical and problem-solving skills.
+
+Project
+
+Tools
+
+Sales Data Analysis
+
+Excel, SQL
+
+Business Intelligence Dashboard
+
+Power BI
+
+Employee Data Analysis
+
+SQL, Excel
+
+HR Analytics Dashboard
+
+Power BI
+
+Student Performance Analysis
+
+Python, Pandas
+
+AI-Powered Data Analysis
+
+Generative AI
+
+Project repositories will be linked here as they are published.
+
+🎯 Current Goals
+
+Build real-world Data Analytics projects.
+
+Develop advanced SQL and Power BI skills.
+
+Create impactful business dashboards.
+
+Explore Generative AI applications in Data Analytics.
+
+Grow as a professional Data Analyst.
+
+📊 GitHub Statistics
+
+
+
+
+
+🤝 Let's Connect
+
+💻 GitHub: @shivgold476-svg
+
+🔗 LinkedIn: www.linkedin.com/in/shivangi-gupta-data
+
+✨ Turning Data into Insights. Transforming Insights into Impact.
+
+⭐ Thanks for visiting my profile!
